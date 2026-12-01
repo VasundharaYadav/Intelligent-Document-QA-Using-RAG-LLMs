@@ -741,7 +741,7 @@ GitHub: https://github.com/VasundharaYadav
 
 Project Repository:
 
-https://github.com/SurajGardi/Intelligent-Document-QA-Using-RAG-LLMs
+https://github.com/VasundharaYadav/Intelligent-Document-QA-Using-RAG-LLMs
 
 ---
 
