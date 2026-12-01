@@ -735,9 +735,9 @@ Potential improvements for future versions include:
 
 # 15. Author
 
-**Suraj Vikas Gardi**
+**Vasundhara Rahul Yadav**
 
-GitHub: https://github.com/SurajGardi
+GitHub: https://github.com/VasundharaYadav
 
 Project Repository:
 
